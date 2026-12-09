@@ -50,11 +50,8 @@ command still works end to end.
 - **Graceful fallback** — if the API is unreachable the bot answers with
   demo data and says so, instead of crashing.
 - **Screener logic** — a coin must move at least 5% *and* trade at least
-  $1B in 24h, filtering out thin, noisy moves. When nothing passes the
-  strict filter, the bot shows the strongest movers that clear the volume
-  bar instead of an empty answer. When no coin passes the
-  strict filter, the bot shows the strongest movers with real volume
-  instead of an empty answer.
+  $1B in 24h, filtering out thin, noisy moves.    When nothing passes the strict filter, the bot shows the strongest movers that clear the volume bar instead of an empty answer.
+When nothing passes the strict filter, the bot shows the strongest movers that clear the volume bar instead of an empty answer.
 
 ## What the CMC API made possible — and where it got in the way
 
